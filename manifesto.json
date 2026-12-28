@@ -1,22 +1,21 @@
 {
  "formato": 1,
  "app": {
-  "versione": "6.1.1",
+  "versione": "6.1.2",
   "note": [
-   "Un avviso conferma quando un aggiornamento è in uso",
-   "Data e ora mostra anche il fuso del Paese scelto al primo avvio",
-   "La cronologia degli aggiornamenti elenca le novità"
+   "Corretto lo schermo nero dopo aver cambiato il nome del computer",
+   "Nelle macchine virtuali lo schermo parte almeno a 1024x768"
   ],
-  "data": 1798479261,
+  "data": 1798485520,
   "parti": [
    {
-    "file": "app/meriggio-6.1.1.tar.gz",
-    "byte": 80582,
-    "sha256": "970dcf5a87ec45be2e13c34eedff14033e5c8f6cac2c8cd395c89f146af2a170"
+    "file": "app/meriggio-6.1.2.tar.gz",
+    "byte": 80953,
+    "sha256": "3b30a7316a07586422f3c82dd890a2ef262d9806d8df3f47756e25ff8d847ff4"
    }
   ],
-  "sha256": "970dcf5a87ec45be2e13c34eedff14033e5c8f6cac2c8cd395c89f146af2a170",
-  "byte": 80582,
+  "sha256": "3b30a7316a07586422f3c82dd890a2ef262d9806d8df3f47756e25ff8d847ff4",
+  "byte": 80953,
   "base": "6.1.0"
  }
 }
